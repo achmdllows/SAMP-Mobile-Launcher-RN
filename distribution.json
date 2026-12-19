@@ -1,0 +1,35 @@
+{
+  "cdnLauncher": "https://githubusercontent.com",
+  "cdnCache": "https://githubusercontent.com",
+  "cache": [],
+  "cacheMode": [],
+  "rss": "",
+  "versionHash": "1.0.0",
+  "packageName": "com.touch.mobile.dark",
+  "projectName": "SAMP Mobile",
+  "filesContinue": [],
+  "launcher": {
+    "appVersion": "0.0.16",
+    "name": "app-release.apk",
+    "hash": "",
+    "bytes": 0,
+    "size": "0 MB"
+  },
+  "servers": [
+    {
+      "id": 1,
+      "show": true,
+      "version": "0.3.7",
+      "icon": "",
+      "events": [
+        { "title": "CEF READY", "style": "red" }
+      ],
+      "slot": 100,
+      "bonus": false,
+      "name": "My SA-MP Server",
+      "description": "Server SA-MP Mobile dengan dukungan CEF",
+      "address": "202.155.17.43:7777",
+      "sampVersion": "0.3.7"
+    }
+  ]
+}
